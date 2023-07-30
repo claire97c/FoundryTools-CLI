@@ -1,5 +1,5 @@
-ftCLI documentation
-===================
+FoundryTools-CLI user guide
+===========================
 
 .. toctree::
    commands/ftcli_assistant
